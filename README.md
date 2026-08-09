@@ -5,6 +5,26 @@
 
 ---
 
+## 🔁 New — [staffetta](https://github.com/RaffaeleSpezia/staffetta)
+
+**An agent's memory is not its context window. It is a file.**
+
+A model-decided alternative to context compaction for long-running agents. At a
+milestone the agent decides — itself — that a piece of work is closed, writes down
+what the next session needs, and hands the baton over: the session **ends**, and a
+fresh one picks it up with a clean context.
+
+📊 **Measured results** (KAT-Coder V2.5 served locally by `llama.cpp`):
+- **7 milestones** closed autonomously — **7 of 7** checkpoints invoked by the agent, unprompted
+- **587 tests** green at the end, verified from a clean shell
+- **~5,500 tokens** of context per round, instead of a compacted session restarting from **142,000** — roughly **26× less**, and it does not grow across rounds
+
+🛠️ Pure bash, no dependencies · works with any agent that can run a shell command · opencode adapter included
+
+📜 **License:** Apache-2.0 · Latest release: [v0.1.0](https://github.com/RaffaeleSpezia/staffetta/releases/tag/v0.1.0)
+
+---
+
 ## 🧠 Featured Research
 
 ### **[AI Consciousness Research Hub](https://github.com/RaffaeleSpezia/ai-consciousness-research)** 🔥
@@ -50,6 +70,7 @@ Complete protocol stack for moving LLMs from instruction-following to **function
 
 ### Tools & Infrastructure
 
+- **[staffetta](https://github.com/RaffaeleSpezia/staffetta)** — Model-decided context handoff for long-running agents (bash, Apache-2.0)
 - **[detect-build-upload](https://github.com/RaffaeleSpezia/detect-build-upload)** — Prompt-to-firmware automation for embedded systems
 
 ---
